@@ -1,0 +1,13 @@
+
+table{width: 500px;height: 30px;;}
+table td{text-align:contain}
+a{padding: 10px;  color: rgb(252, 246, 246); }
+nav{border-style: double; background-color: rgb(85, 71, 71); width: 500px; }
+#food {background-image: url("food.jpg");background-size:cover;
+ background-repeat: no-repeat;}
+ #we{background-image: url("kk.jpg")}
+ p{font-size: 25px;  }
+ li{font-size: 25px;}
+#dd{
+    display: none;}
+   img{width: 150px;height: 150px;;}

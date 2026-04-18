@@ -1,0 +1,133 @@
+<html dir="rtl">
+    <head>
+        
+<link rel="stylesheet" href="style.css">
+<script src="myFunctions.js"></script>
+    </head>
+    
+    
+    <body>
+<header>
+  
+</header>
+<section>
+    <center>
+   <table border="border" id="tabl2">
+
+<tr>
+<th>الرمز</th>
+<th>الوجبة</th>
+<th>السعر</th>
+<th>اظهار التفاصيل</th>
+<th>اختيار</th>
+</tr>
+
+<tr>
+        
+    <td>sf-001</td>
+    
+    <td>برجر لحم/دجاج  </td>
+    <td>100000ل.س</td>
+    <td><input type="checkbox" id="check-1" onclick="toggleDetails(1)">   </td>
+    <td><input type="checkbox" class="meal-check" value="sf-001"> </td>
+  
+
+</tr>
+
+<tr id="details-1" style="display: none"  > 
+     <td colspan="5" style="text-align: center"><h3>برجر لحم</h3>
+            اسم المطبخ: أمريكي
+          <br>  تصنيف الطعام: وجبات سريعة
+           <br> المكونات:
+            لحم بقري مشوي يعطي طعم مدخن، خبز برجر طري محمص، خس طازج، طماطم، بصل، جبنة شيدر ذائبة، مخلل.
+           <br> الصلصة:
+            كاتشب + مايونيز + خردل، و صوص خاص يحتوي على مخلل وتوابل
+        <br>
+        <img src="d.jpg">
+        </td></tr>
+</tr>
+<tr>
+        <td>sf-002</td>
+        <td>ستربس دجاج</td>
+        <td>90000 ل.س</td>
+        <td><input type="checkbox" id="check-2" onclick="toggleDetails(2)">     </td>
+        <td><input type="checkbox" class="meal-check" value="sf-002"> </td>
+    </tr>
+    <tr id="details-2" style="display: none"  > 
+            <td colspan="5" style="text-align: center"><h3>ستربس الدجاج</h3>
+                    اسم المطبخ: أمريكي
+                   <br> تصنيف الطعام: مقبلات / وجبات سريعة
+                  <br>  المكونات:
+                    شرائح دجاج متبلة، مغطاة بطبقة مقرمشة من الطحين أو البقسماط، مقلية حتى تصبح ذهبية.
+                   <br> الصلصة:
+                    باربكيو مدخن، عسل مع خردل، أو صوص ثوم كريمي.
+                <br>
+                <img src="b.jpg">
+                
+                </td></tr>
+    <tr>
+            <td>sf-003</td>
+            <td>كبسة دجاج</td>
+            <td>75000ل.سام</td>
+            <td><input type="checkbox" id="check-3" onclick="toggleDetails(3)">   </td>
+            <td><input type="checkbox" class="meal-check" value="sf-003"> </td>
+        </tr>
+        <tr id="details-3" style="display: none"  > 
+                <td colspan="5" style="text-align: center"><h3>كبسة دجاج</h3>
+                    سم المطبخ: سعودي / خليجي
+                    <br>    تصنيف الطعام: طبق رئيسي
+                      <br>  المكونات:
+                        أرز بسمتي مطبوخ بمرق الدجاج مع بهارات (هيل، قرفة، لومي)، دجاج متبل، طماطم، بصل، ثوم، ومكسرات وزبيب للتزيين.
+                      <br>  الصلصة:
+                        صلصة الدقوس (طماطم + فلفل حار + ثوم + ليمون)
+                    <br>
+                <img src="e.jpg">
+            </td></tr>
+        <tr>
+                <td>sf-004</td>
+                <td>سوشي</td>
+                <td>150000ل.س</td>
+                <td><input type="checkbox" id="check-4" onclick="toggleDetails(4)">   </td>
+    <td><input type="checkbox" class="meal-check" value="sf-004"> </td>
+            </tr>
+            <tr id="details-4" style="display: none"  > 
+                    <td colspan="5" style="text-align: center"><h3>سوشي</h3>
+                            اسم المطبخ: ياباني
+                          <br>  تصنيف الطعام: وجبة خفيفة / طبق رئيسي
+                          <br>  المكونات:
+                            أرز سوشي متبل بالخل، أعشاب بحرية، سمك (سلمون/تونة)، خيار، أفوكادو.
+                           <br> الصلصة:
+                            صوص الصويا، واسابي (حار)، زنجبيل مخلل.
+                        
+                            <br>
+                <img src="a.jpg">
+                        </td></tr>
+            <tr>
+                   
+                    <td>sf-005</td>
+                    <td>ديم سام</td>
+                    <td>200000ل.س</td>
+                    <td><input type="checkbox" id="check-5" onclick="toggleDetails(5)">   </td>
+                    <td><input type="checkbox" class="meal-check" value="sf-005"></td>
+                </tr>
+                <tr id="details-5" style="display: none"  > 
+                        <td colspan="5" style="text-align: center"><h3>ديم سام</h3>
+                            اسم المطبخ: صيني
+                              <br>  تصنيف الطعام: مقبلات / وجبات خفيفة
+                               <br> المكونات:
+                                عجينة رقيقة محشوة لحم أو دجاج أو روبيان مع خضار، مطهوة على البخار أو مقلية.
+                              <br>  الصلصة:
+                                صوص الصويا + زيت السمسم + صوص حار أو خل الأرز
+                                <br>
+                <img src="c.jpg">
+                            </td></tr>
+        </center>
+   
+      </table> 
+   
+   <br>   <button type="button" onclick="validateandproceed()">متابعة</button>
+</section>
+
+    </body>
+    <script src="myFunctions.js"></script>
+</html>

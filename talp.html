@@ -1,0 +1,46 @@
+<html dir="rtl">
+    <head>
+            <link rel="stylesheet" href="style.css">
+ 
+
+    </head>
+    
+    
+    <body>
+            <center>
+
+<form >
+<label>الاسم الكامل لمقدم الطلب</label>
+<br><input type="text" id="name"  pattern="^[a-zA-Z]+ [a-zA-Z]+$"title="يرجى كتابة الاسم بلغة الانكليزية مع مسافة واحدة بينهما" oninput="validateEnglish(this)"> <br><br>
+<label>رقم الحساب المصرفي </label>
+<br><input type="text" id="bank" maxlength="6"pattern="\d{6}" title="يجب ان يكون 6 ارقام"oninput="validateBankNumber"(this)  required><br><br>
+<label>تاريخ الطلب </label>
+<br><input type="date"><br><br>
+<label> رقم الموبايل</label>
+<br><input type="text" id="phon" maxlength="10" pattern="09(3|4|5|6|8|9)\d{7}" title="يجب ان  يبدأ الرقم ب 09"oninput="validatePhone" ><br>
+<br> <input type="button"  value="ارسال"  onclick="showReceipt()"><br><br>
+
+
+</form>
+<div id="receiptbox"  style="display: none" >  
+<h2>فاتورة الطلب</h2> 
+<p>المبلغ الاجمالي<span id="restotal">0</span>ل.س</p>  
+<p>(10%) ضريبة<span id="restax">0</span>ل.س</p>  
+<h3>المبلغ الصافي<span id="resfinal">0</span>ل.س</h3> 
+ </div>
+ <script src="myFunctions.js"></script>
+
+
+
+
+
+
+
+
+
+            </center>      
+    
+
+ 
+    </body>
+</html>
